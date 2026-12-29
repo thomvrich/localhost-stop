@@ -1,0 +1,15 @@
+# Built by build.sh
+*.app/
+
+# macOS
+.DS_Store
+
+# Only the art the app uses goes in the repo. Sources and old versions stay local.
+/art/*
+!/art/AppIcon.icns
+!/art/icon.png
+!/art/screenshot.png
+!/art/screenshot-show-all.png
+!/art/stop.svg
+!/art/force.svg
+!/art/menubar.svg
