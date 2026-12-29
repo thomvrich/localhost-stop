@@ -5,13 +5,13 @@
 A Mac menu bar app that shows the local servers you have running and lets you stop them. It looks like US road signs, because everyone already knows what a stop sign does.
 
 <p>
-  <img src="art/screenshot.png" width="346" valign="top" alt="The app window listing three local servers on green highway signs, each with a red stop sign next to it">
-  <img src="art/screenshot-show-all.png" width="346" valign="top" alt="The same window with Show All on, adding servers run by macOS and other apps below a line">
+  <img src="art/screenshot.png" width="48%" valign="top" alt="The app window listing three local servers on green street signs, each with a red stop sign next to it">
+  <img src="art/screenshot-show-all.png" width="48%" valign="top" alt="The same window with Show All on, adding servers run by macOS and other apps below a line">
 </p>
 
 ## What it does
 
-- **See what's running.** Each server gets a green highway sign with its port and program, plus the folder it was started from.
+- **See what's running.** Each server gets a green street sign, with the port as the street name and the program where "Ave" would go. The folder it was started from is underneath.
 - **Open it.** Click a green sign to open that server in your browser.
 - **Stop it.** Click the stop sign. **Stop All** stops all of yours at once, after asking.
 - **Force it.** If a server ignores the stop, a yellow warning sign appears. Clicking it ends the server immediately, so unsaved work may be lost.

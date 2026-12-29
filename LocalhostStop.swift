@@ -221,7 +221,7 @@ func art(_ name: String, size: CGFloat, template: Bool = false) -> NSImage {
     return image
 }
 
-// The green highway sign: starts at 104 wide and stretches with the name
+// The green street sign: starts at 104 wide and stretches with the name
 struct PortSign: View {
     let port: Int
     let name: String
