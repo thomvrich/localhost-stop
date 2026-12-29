@@ -20,15 +20,23 @@ A Mac menu bar app that shows the local servers you have running and lets you st
 
 ## Install
 
+**[Download the latest version](https://github.com/thomvrich/localhost-stop/releases/latest)**, open the zip, and drag **Localhost Stop** into Applications. Then look for `//` in your menu bar.
+
+The first time you open it, macOS will say it can't verify the app, because it isn't signed with a paid Apple developer account. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**. You only need to do this once.
+
+The download needs macOS 13 or later and a Mac with Apple silicon (M1 or newer). On an Intel Mac, build it yourself.
+
+### Build it yourself
+
 You need macOS 13 or later and Apple's command line tools. If you don't have the tools, run `xcode-select --install`.
 
-Download or clone this repo, then run this from its folder:
+Clone this repo or download the source code, then run this from its folder:
 
 ```
 bash build.sh
 ```
 
-The app opens when it's built. Look for `//` in your menu bar. To keep it, drag **Localhost Stop** into Applications.
+The app opens when it's built. To keep it, drag **Localhost Stop** into Applications.
 
 ## How it works
 
